@@ -1,4 +1,5 @@
 Commit range: 2340b626..origin/3_0_31_2
+
 [bbec54e](../commit/bbec54e38ce6dceba4dad03066a0c4f661239527) Documentation_cpu-freq  
 [a48bdea](../commit/a48bdea709f9460c92f3a6838eca84e8db1b71e9) arch_arm_include_asm  
 [c8f8272](../commit/c8f8272006f6b99b9660abfdb20d1adaef1478fb) arch_arm_kernel  
