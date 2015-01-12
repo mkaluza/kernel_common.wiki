@@ -13,6 +13,20 @@ There are drivers we don't use - there's no point in porting them
 #i think it's not important
  drivers/mmc/core/core.c                       |   24 +-
 
+#those aren't compiled, but are #included in android.c...
+ drivers/usb/gadget/composite.c                |  118 ++-
+ drivers/usb/gadget/f_accessory.c              |    1 +
+ drivers/usb/gadget/f_adb.c                    |    1 +
+ drivers/usb/gadget/f_audio_source.c           |    5 +-
+ drivers/usb/gadget/f_mass_storage.c           |   61 +-
+ drivers/usb/gadget/f_mtp.c                    |    1 +
+ drivers/usb/gadget/f_phonet.c                 |   44 +-
+ drivers/usb/gadget/f_rndis.c                  |    2 +
+ drivers/usb/gadget/rndis.c                    |   23 +-
+ drivers/usb/gadget/storage_common.c           |    7 -
+ drivers/usb/gadget/u_ether.c                  |    3 -
+ drivers/usb/gadget/u_serial.c                 |    9 +-
+
  fs/proc/base.c                                |  230 ++++--
 
  net/netfilter/xt_qtaguid.c                    |    1 +
@@ -73,19 +87,6 @@ Copied bcmdhd driver from samsung tree - it compiles
 
 #only differences here are in #ifdef CONFIG_USB_ANDROID_SAMSUNG_COMPOSITE, which isn't used anyway
  drivers/usb/gadget/android.c                  |   62 ++
-#those aren't even compiled
- drivers/usb/gadget/composite.c                |  118 ++-
- drivers/usb/gadget/f_accessory.c              |    1 +
- drivers/usb/gadget/f_adb.c                    |    1 +
- drivers/usb/gadget/f_audio_source.c           |    5 +-
- drivers/usb/gadget/f_mass_storage.c           |   61 +-
- drivers/usb/gadget/f_mtp.c                    |    1 +
- drivers/usb/gadget/f_phonet.c                 |   44 +-
- drivers/usb/gadget/f_rndis.c                  |    2 +
- drivers/usb/gadget/rndis.c                    |   23 +-
- drivers/usb/gadget/storage_common.c           |    7 -
- drivers/usb/gadget/u_ether.c                  |    3 -
- drivers/usb/gadget/u_serial.c                 |    9 +-
 
 #not important in the long run
  drivers/mmc/core/bus.c                        |   10 +-
