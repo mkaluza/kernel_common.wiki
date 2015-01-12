@@ -30,11 +30,8 @@ Commit range: e42143..origin/3_0_31_2
 [3e1a463](../commit/3e1a463a40a538be581923318dd0108883f80f18) security  
 [78a49ad](../commit/78a49ad08dfb359d59bdeb687dcbf4c806d0f792) drivers_tty_serial_  
 [de54772](../commit/de54772cec621b3a78ba06bde351e838c70a65ee) 00024_arch_arm_mach-ux500  
-[c0f830f](../commit/c0f830f99ccd1da601d7573dee8138fc349c1a0c) 00138_net_netfilter  
 [4aacaef](../commit/4aacaef37753f0e677c3068897219f7eeca895f3) 00129_kernel_power  
 [922301e](../commit/922301ed1130aa9e19995f7159ad7b43dfd60dc4) 00121_include_linux  
-[276f80a](../commit/276f80a238151a906d668e96adcb3649ea2a128c) 00103_drivers_usb_gadget  
-[8fb247b](../commit/8fb247bb4ddd111c27c869a432e24a266a43e6f4) 00088_drivers_rtc  
 [53e0a94](../commit/53e0a940161146409fdbd315db480f15b95876f8) 00070_drivers_misc  
 [0ba6429](../commit/0ba64298dafa611a7d13c69afa159d4518cd7048) 00043_drivers_cpufreq  
 [5cca9f0](../commit/5cca9f08bbcd2dda39553c1a062baf7a62db2ae0) 00031_drivers_base  
@@ -43,10 +40,16 @@ Commit range: e42143..origin/3_0_31_2
 [29be79d](../commit/29be79d5498cf5cef9699d1982f5fc3817de0be3) 00120_drivers_tee  
 [ca910d5](../commit/ca910d52365f36e611e939d070059dcc9df7fe8a) 00117_drivers_switch  
 [e23bfb9](../commit/e23bfb9acce39a06132ddbf502d86cc70b7d7133) 00093_drivers_staging_android  
-[2440af4](../commit/2440af4f943d6c4c0ac7690c00bbd626bc8608c5) 00078_drivers_net_wireless_bcmdhd  
-[91cfa31](../commit/91cfa31991d015a6b3fb63b3f6955444c88db6b1) 00075_drivers_net_wireless_bcm4329  
-[2340b626](../commit/2340b626b068ed31ed5eb4ed686d02e59b66276f) 00032_drivers_gpu_ion  
+
 
 # Done
 
 Move lines from above here
+
+[2340b626](../commit/2340b626b068ed31ed5eb4ed686d02e59b66276f) 00032_drivers_gpu_ion
+
+[2440af4](../commit/2440af4f943d6c4c0ac7690c00bbd626bc8608c5) 00078_drivers_net_wireless_bcmdhd  
+[91cfa31](../commit/91cfa31991d015a6b3fb63b3f6955444c88db6b1) 00075_drivers_net_wireless_bcm4329  
+[276f80a](../commit/276f80a238151a906d668e96adcb3649ea2a128c) 00103_drivers_usb_gadget  
+[8fb247b](../commit/8fb247bb4ddd111c27c869a432e24a266a43e6f4) 00088_drivers_rtc  
+[c0f830f](../commit/c0f830f99ccd1da601d7573dee8138fc349c1a0c) 00138_net_netfilter  
