@@ -29,11 +29,6 @@ include/drm
 
  fs/proc/base.c                                |  230 ++++--
 
- mm/ashmem.c                                   |    4 +-
- mm/madvise.c                                  |   10 +-
- mm/page_alloc.c                               |    2 +-
- mm/vmscan.c                                   |    1 -
-
  net/netfilter/xt_qtaguid.c                    |    1 +
  net/netfilter/xt_qtaguid_internal.h           |   22 +-
  net/netfilter/xt_qtaguid_print.c              |   15 +-
@@ -82,4 +77,9 @@ Since bcmdhd is a problematic matter, it deserves a section of its own
  drivers/base/power/runtime.c                  |    2 -
 
  drivers/misc/uid_stat.c                       |   39 +-
+
+ mm/ashmem.c                                   |    4 +-
+ mm/madvise.c                                  |   10 +-
+ mm/page_alloc.c                               |    2 +-
+ mm/vmscan.c                                   |    1 -
 
