@@ -1,6 +1,7 @@
 ### Exclude
 
 There are drivers we don't use - there's no point in porting them
+
 drivers/gpu/ion
 drivers/video/av8100
 drivers/gpu/drm
@@ -8,6 +9,7 @@ include/drm
 
 ### Check and merge
 
+```
  drivers/mmc/card/block.c                      |    9 +-
  drivers/mmc/core/bus.c                        |   10 +-
  drivers/mmc/core/core.c                       |   24 +-
@@ -33,23 +35,29 @@ include/drm
  net/netfilter/xt_qtaguid_internal.h           |   22 +-
  net/netfilter/xt_qtaguid_print.c              |   15 +-
  55 files changed, 2516 insertions(+), 286 deletions(-)
+```
 
 ### wifi
 
 Since bcmdhd is a problematic matter, it deserves a section of its own
 
+```
  drivers/net/wireless/bcm4329/dhd_common.c     |   38 +-
  drivers/net/wireless/bcm4329/dhd_linux.c      |   11 +
  drivers/net/wireless/bcmdhd/include/aidmp.h   |    8 +-
  drivers/net/wireless/bcmdhd/include/bcmcdc.h  |   55 +-
  drivers/net/wireless/bcmdhd/include/bcmdefs.h |   65 +-
+```
 
 ### check / low prio
 
+```
  drivers/staging/android/lowmemorykiller.c     |   13 +-
+```
 
 ### ignore
 
+```
  drivers/gpu/ion/Kconfig                       |    1 +
  drivers/gpu/ion/Makefile                      |    2 +
  drivers/gpu/ion/ion.c                         | 1082 +++++++++++++++++++++++++
@@ -57,9 +65,11 @@ Since bcmdhd is a problematic matter, it deserves a section of its own
  drivers/gpu/ion/ion_heap.c                    |  129 +++
  drivers/gpu/ion/ion_priv.h                    |  173 ++++
  drivers/gpu/ion/ion_system_heap.c             |  341 ++++++++
+```
 
 ### DONE / ignore
 
+```
  net/bluetooth/hci_sock.c                      |    2 +-
  net/bluetooth/l2cap_core.c                    |    2 +-
  include/linux/ion.h                           |    1 +
@@ -82,4 +92,5 @@ Since bcmdhd is a problematic matter, it deserves a section of its own
  mm/madvise.c                                  |   10 +-
  mm/page_alloc.c                               |    2 +-
  mm/vmscan.c                                   |    1 -
+```
 
