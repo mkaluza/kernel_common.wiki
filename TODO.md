@@ -2,10 +2,10 @@
 
 There are drivers we don't use - there's no point in porting them
 
-drivers/gpu/ion
-drivers/video/av8100
-drivers/gpu/drm
-include/drm
+- drivers/gpu/ion
+- drivers/video/av8100
+- drivers/gpu/drm
+- include/drm
 
 ### Check and merge
 
