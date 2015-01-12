@@ -10,10 +10,8 @@ There are drivers we don't use - there's no point in porting them
 ### Check and merge
 
 ```
- drivers/mmc/card/block.c                      |    9 +-
- drivers/mmc/core/bus.c                        |   10 +-
+#i think it's not important
  drivers/mmc/core/core.c                       |   24 +-
- drivers/mmc/core/sd.c                         |    2 +-
 
  fs/proc/base.c                                |  230 ++++--
 
@@ -88,5 +86,12 @@ Copied bcmdhd driver from samsung tree - it compiles
  drivers/usb/gadget/storage_common.c           |    7 -
  drivers/usb/gadget/u_ether.c                  |    3 -
  drivers/usb/gadget/u_serial.c                 |    9 +-
+
+#not important in the long run
+ drivers/mmc/core/bus.c                        |   10 +-
+
+ drivers/mmc/card/block.c                      |    9 +-
+ drivers/mmc/core/sd.c                         |    2 +-
+
 ```
 
