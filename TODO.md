@@ -41,13 +41,7 @@ There are drivers we don't use - there's no point in porting them
 
 Since bcmdhd is a problematic matter, it deserves a section of its own
 
-```
- drivers/net/wireless/bcm4329/dhd_common.c     |   38 +-
- drivers/net/wireless/bcm4329/dhd_linux.c      |   11 +
- drivers/net/wireless/bcmdhd/include/aidmp.h   |    8 +-
- drivers/net/wireless/bcmdhd/include/bcmcdc.h  |   55 +-
- drivers/net/wireless/bcmdhd/include/bcmdefs.h |   65 +-
-```
+Copied bcmdhd driver from samsung tree - it compiles
 
 ### check / low prio
 
