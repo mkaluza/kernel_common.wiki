@@ -8,8 +8,6 @@ include/drm
 
 ### Check and merge
 
- drivers/misc/uid_stat.c                       |   39 +-
-
  drivers/mmc/card/block.c                      |    9 +-
  drivers/mmc/core/bus.c                        |   10 +-
  drivers/mmc/core/core.c                       |   24 +-
@@ -82,4 +80,6 @@ Since bcmdhd is a problematic matter, it deserves a section of its own
  drivers/base/Kconfig                          |    7 +-
  drivers/base/power/main.c                     |   10 +-
  drivers/base/power/runtime.c                  |    2 -
+
+ drivers/misc/uid_stat.c                       |   39 +-
 
